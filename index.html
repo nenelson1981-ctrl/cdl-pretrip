@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Virginia Class A CDL | Pre-Trip Practice</title>
+<style>
+:root{color-scheme:light dark;--bg:#eff4f9;--card:#fff;--ink:#172b40;--muted:#526478;--line:#cbd5e1;--blue:#194d8a;--soft:#eaf3ff;--green:#147a4a;--warn:#a33c09;--danger:#ab2638}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:12px 12px 40px}header{padding:22px 20px;background:#163a62;color:#fff;border-radius:18px;margin:0 0 12px}h1{font-size:clamp(23px,5vw,33px);line-height:1.2;margin:0 0 8px}h2{font-size:20px;line-height:1.25;margin:0}p{margin:8px 0}small,.muted{color:var(--muted)}header small{color:#d4e6fc}.card,details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px;margin:12px 0}summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-weight:750;gap:10px;min-height:38px}summary::before{content:"▸";color:var(--muted)}details[open]>summary::before{content:"▾"}summary span:first-of-type{flex:1}.chip{font-size:13px;padding:4px 9px;border-radius:30px;background:var(--soft);color:var(--blue);white-space:nowrap}.complete{color:var(--green)}.critical{border-left:5px solid var(--danger)}.critical-text{font-weight:750;color:var(--danger)}.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}button,select{font:inherit;border-radius:9px;padding:11px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px;cursor:pointer}button.primary{background:#194d8a;color:white;border-color:#194d8a}button:disabled{opacity:.55;cursor:default}progress{width:100%;height:14px;accent-color:var(--green)}.progressline{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;font-weight:750}label{cursor:pointer}.step{border-top:1px solid var(--line);padding:13px 0}.step-label{display:flex;align-items:flex-start;gap:11px;font-weight:650;min-height:44px}.step input[type=checkbox]{margin:3px 0 0;accent-color:var(--green);width:25px;height:25px;flex:none}.step.done .step-label span{text-decoration:line-through;color:var(--muted)}.prompt{background:var(--soft);padding:11px 13px;border-radius:9px;margin:0 0 3px 36px}.prompt b{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}.prompt.action b{color:var(--warn)}.prompt em{font-style:normal}.numbers{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.numbers div{background:var(--soft);border-radius:8px;padding:9px 12px;font-variant-numeric:tabular-nums}.numbers strong{display:block;font-size:19px}.timer{background:var(--soft);border:1px solid var(--line);padding:12px;border-radius:10px;margin:12px 0}.time{font:800 3rem/1.1 system-ui,sans-serif;font-variant-numeric:tabular-nums;text-align:center;margin:12px 0}.timer .controls{justify-content:center}.timer-message{text-align:center;font-weight:650;min-height:24px}.quizitem{border:0;border-top:1px solid var(--line);padding:14px 0;margin:0;min-width:0}.quizitem legend{padding-top:12px;font-weight:700}.quizitem label{display:flex;gap:8px;padding:10px 8px;border:1px solid var(--line);border-radius:9px;margin:8px 0;align-items:center}.quizitem input{width:19px;height:19px;flex:none;accent-color:var(--blue)}.feedback{font-size:14px;padding:8px 10px;background:var(--soft);border-radius:8px}.hidden,[hidden]{display:none!important}footer{font-size:13px;color:var(--muted);margin:20px 4px}.sticky{position:sticky;top:0;z-index:2;box-shadow:0 4px 15px #172b4012}.caution{border-left:4px solid var(--warn);padding-left:10px}@media(prefers-color-scheme:dark){:root{--bg:#111923;--card:#1d2936;--ink:#eef4fb;--muted:#b1c2d2;--line:#405167;--blue:#b3d4ff;--soft:#253b54;--green:#72e1a7;--warn:#ffb274;--danger:#ff8e9e}}@media(max-width:420px){main{padding:8px}.card,details{padding:12px}.prompt{margin-left:0}.sticky{position:static}}
+</style></head><body><main>
+<header><small>CLASS STUDY COMPANION • VIRGINIA</small><h1>Class A CDL Pre-Trip Practice</h1><p>Walk-around checklist • spoken scripts • 60-second brake timer • review quiz</p><small>Based on Ancora Class A PTI Master Study Guide, revised June 15, 2026.</small></header>
+<section class="card"><h2>How to practice</h2><p>Physically go to, point at and touch each inspection component, identify it and verbalize its condition. Check items off only after completing them.</p><p><b>REQUIRED SCRIPT</b> identifies the guide's highlighted wording; <b>SAY</b> is a practice statement based on its component descriptions; <b>DO</b> is a physical action.</p><p class="caution">Use only in supervised training or with the vehicle safely secured. Never look at or operate your phone while driving. State actual gauge readings and report failures honestly; do not announce a pass unless verified.</p></section>
+<section class="card sticky"><div class="progressline"><span id="progressText">0 completed</span><span id="percent">0%</span></div><progress id="bar" value="0" max="100"></progress><div class="controls"><label for="mode">Mode</label><select id="mode"><option value="study">Show scripts</option><option value="memory">Memory test</option></select><label for="filter">Display</label><select id="filter"><option value="all">All steps</option><option value="remaining">Remaining</option><option value="air">Air brakes only</option></select><button id="reset">Reset</button></div><small id="saveNote">Progress is saved on this device when browser storage is available.</small></section>
+<section class="card"><h2>Memorize the numbers</h2><div class="numbers"><div>Steer tires<strong>4/32″ minimum</strong></div><div>Governor cut-off<strong>120–140 PSI</strong></div><div>Applied leakage<strong>≤4 PSI / 60 sec</strong></div><div>Low air warning<strong>~60 PSI</strong></div><div>Spring brakes<strong>~40–20 PSI</strong></div><div>Service brake test<strong>~5 MPH</strong></div></div><small>These are guide-specific practice targets. Announce actual readings.</small></section>
+<div id="checklist"></div><section class="card" id="quizPanel" hidden><h2>Summary quiz</h2><p id="quizIntro">Choose the best answer for each question. Score your answers, then review explanations.</p><form id="quiz"></form><div class="controls"><button type="button" class="primary" id="grade">Grade quiz</button><button type="button" id="retake">Reset quiz</button></div><p id="score" role="status" aria-live="polite"></p></section><section class="card" id="quizLaunch"><h2>Ready for the summary quiz?</h2><p>Complete the checklist for the full review, or open the quiz now to practice.</p><button id="openQuiz" class="primary">Open review quiz</button></section><footer>Source: Ancora Class A PTI Study Guide, revised 2026-06-15. Training companion, not a substitute for your instructor or the applicable licensing requirements. No account, network connection, or data transmission is required.</footer></main>
+<script>
+const say=(name,prompt,action)=>({name,prompt,type:'say',action}), script=(name,prompt,action)=>({name,prompt,type:'script',action}), act=(name,prompt)=>({name,prompt,type:'action'});
+const sections=[
+["Pre-inspection & front of vehicle",[
+say("Chocks and keys","My wheels are chocked; my keys are in my pocket."),
+say("Clearance, signal and marker lights, and headlights","They are not chipped, cracked or broken, and they are clean and of the correct color."),
+script("Check for leaks and vehicle stance","I see no coolant, oil or power steering leaks; there is no oil or fluid dripping from the engine or the transmission. The truck is not leaning to the left or the right.")]],
+["Engine compartment",[
+say("Passenger side — coolant reservoir","Not damaged, filled to proper level, I see no fluid leaks."),
+say("Passenger-side hoses and wires","I see no frayed/exposed wires; no damaged, leaking, or dry-rotted hoses."),
+say("Driver-side hoses and wires","I see no frayed/exposed wires; no damaged, leaking, or dry-rotted hoses."),
+script("Oil level (engine OFF)","I would pull the oil level stick, wipe, and reinsert it - the level must be above refill mark."),
+say("Power steering reservoir","Filled to proper level, hoses secure, I see no leaks.")]],
+["Steering system",[
+...["Steering rod and joints","Steering gear box","Pitman arm","Drag link","Steering knuckle","Tie rod"].map(n=>say(n,"Securely mounted, not worn, cracked or broken; no missing nuts, bolts or cotter keys, where applicable.")),
+say("Steering joints and sockets","All joints and sockets are not worn or loose.")]],
+["Suspension & front brakes",[
+say("Leaf springs and front/rear mounts","Not shifted, cracked, or broken; no missing parts."),
+say("U-bolts","Securely mounted, none missing or broken."),
+say("Shock absorber","Not damaged, securely mounted; I see no fluid leaks."),
+say("Brake hose","Securely mounted, not cut, cracked, dry-rotted, or bulging; I hear no air leaks."),
+say("Brake linings","Not dangerously thin; I see no signs of oil or grease."),
+say("Brake drum","Not cracked or broken; no illegal welds; no signs of oil or grease.")]],
+["Steer axle wheel & tire",[
+say("Tire tread","No less than 4/32-inch minimum depth; tread evenly worn."),
+say("Inner and outer sidewalls","No cuts, bulges or damage on the inner and outer sidewalls."),
+say("Valve stem and cap","Valve stem and cap are securely mounted."),
+script("Tire pressure","I would use an Air Pressure gauge to check tire pressure."),
+say("Rim","Not damaged, cracked, or bent; no welds other than factory."),
+say("Lug nuts and studs","No missing lug nuts or studs, no rust trails or shiny threads, or elongated holes."),
+act("Close and latch hood","Physically close the hood and latch it.")]],
+["Side of vehicle",[
+say("Mirrors and mounting brackets","Clean, not cracked or broken, securely mounted. No missing nuts or bolts."),
+say("Signal and marker lights","Not chipped, cracked or broken. Clean and of correct color."),
+say("Fuel tank","Securely mounted, not damaged, cap secure, lines not damaged, I see no fluid leaks."),
+say("DEF tank","Securely mounted, not damaged, cap secure, lines and wires not damaged, I see no fluid leaks."),
+say("Battery box","Batteries securely attached, cables not worn, no excessive corrosion.","Open battery box before inspecting."),
+act("Battery box cover","Close the box cover and confirm it is secure."),
+say("Frame and crossmembers","No holes, no illegal welds, no missing nuts or bolts or missing crossmembers.")]],
+["Coupling system",[
+say("Air and electric lines — conditions","Securely mounted to the truck and the trailer. They are not cut, cracked, chafed, taped or worn. I hear no air leaks."),
+say("Air and electric lines — routing","Air lines and electric lines are securely seated, not tangled, crimped, pinched or dragging on the catwalk."),
+say("Release arm","Securely mounted. No missing nuts or bolts. It is in the locked position."),
+say("Fifth-wheel skid plate","Properly greased; no gap between the apron and skid plate. Securely mounted to the platform."),
+say("Kingpin","Kingpin is not bent, damaged or worn."),
+say("Apron","Apron is not cracked or broken."),
+say("Locking jaws","Not cracked, broken or damaged. Jaws are locked around kingpin shank; there is no play between jaws and kingpin."),
+say("Tractor taillights and reflectors","Not chipped, cracked, broken or damaged, clean and of the correct color red.")]],
+["Trailer",[
+say("Trailer frame and crossmembers","Not damaged, no cracks, holes or broken welds. No missing crossmembers."),
+say("Trailer floor","No breaks or holes."),
+say("Landing gear and pads","The landing gear frame and landing gear pads are not cracked, broken or damaged. It is fully raised and the crank handle is secured."),
+script("Landing gear clearance","The fifth wheel skid plate is positioned so that the landing gear clears the tractor frame when turning."),
+say("Trailer clearance, signal, marker and ABS lights","Not chipped, cracked, broken or damaged; clean and of the correct color."),
+say("Sliding tandem locking handle and pins","Locking handle and pins are in the locked position."),
+say("DOT tape","DOT tape is not missing or peeling and runs the length and width of the trailer."),
+say("Trailer rear clearance, ID, marker and signal lights","Not chipped, cracked, broken or damaged, and they are clean and of the correct color of red.")]],
+["In-cab inspection",[
+act("Key ON","Turn the key to the right, to the ON position so you have electrical power."),
+script("ABS, DEF and REGEN indicators","My ABS lights have both come on and off on the dash and the trailer and my DEF and REGEN lights are all functioning properly."),
+act("Pump brake pedal","Pump the brake pedal a few times so you can hear your air governor cut off."),
+script("Safe start","Now I Will Perform a Safe Start: My truck is in neutral, brakes are set.","Start the engine."),
+script("Build air to operating level","I will allow my air to build to a SAFE OPERATING LEVEL, I will listen for my AIR GOVERNOR to CUT OFF at appx. 120 to 140 PSI."),
+act("Wait for governor cut-off","Sit, listen and wait for it to happen."),
+script("Announce governor cut-off","My AIR GOVERNOR has CUT OFF at _____ on my Primary and _____ on my secondary."),
+say("City and highway horns","City and highway horns work properly."),
+say("Windshield","Not chipped, cracked, broken or damaged and it is clean. There are no illegal stickers, and all other stickers are up to date."),
+say("Mirrors","Not chipped, cracked, broken or damaged and they are clean. My mirrors are adjusted to me."),
+say("Wiper arms and blades","My wiper arms and blades are secure and are not damaged."),
+say("Wipers and washer fluid","Wipers and washer fluid function properly."),
+say("Heater and defroster","My heater and defroster are functional and working properly.","Activate and confirm both."),
+say("Fire extinguisher","The fire extinguisher is securely mounted and fully charged."),
+say("Spare fuses","Spare fuses are onboard."),
+say("Emergency triangles","I have three reflective triangles in the red box under the rear seat.")]],
+["Air brake tests — critical failure zone",[
+script("1. Shutdown setup","I am shutting off my engine and turning my key back to the ON position so that I have electrical power.","Engine OFF, key ON."),
+script("2. Settle air","I will release my brakes and allow the air to settle.","Push BOTH knobs IN. Let the air settle."),
+script("3. Explain applied leakage test","Now I am going to apply pressure to my brake pedal, start a timer and I should lose no more than 4 PSI in 60 seconds."),
+{...act("4. Execute 60-second test","Put your foot on the pedal FIRST then START your timer. Hold pressure for 60 seconds. Visually double-check that the key is fully ON and both knobs are IN; do not touch either."),timer:true},
+script("5. Announce leakage result","I did NOT lose more than 4 PSI in 60 Seconds."),
+script("6A. Explain low air alarm test","Now I will fan my brakes until my Low Air Alarm and Light CUT ON at approximately 60 PSI."),
+act("6B. Perform low air warning test","Fan until the light and alarm cut on, then stop fanning."),
+script("6C. Announce warning pressure","My low air alarm and light CUT ON at _____ PSI."),
+script("7A. Explain spring brake test","Now I will continue to fan my brakes until my trailer and tractor brakes set which should happen at about 40/20 PSI."),
+act("7B. Perform spring brake test","Fan until both knobs pop out; observe the actual pressures."),
+script("7C. Announce spring brake pressures","My trailer brakes have set at ___ and my Tractor brakes have set at ___."),
+say("8A. Safe start","My truck is in neutral, brakes are set.","Start the truck."),
+script("8B. Rebuild air","Now I will allow my air pressure to build to approximately 60 PSI at which point my Low Air Alarm and Light should CUT OFF."),
+act("8C. Wait for warning to cut off","Wait until warning light and alarm cut off."),
+script("8D. Announce actual warning cut-off","My Low Air Alarm and Light have CUT OFF at ___."),
+script("9A. Explain governor cut-off","I will continue to allow my air pressure to build to a SAFE OPERATING LEVEL and listen for my Air Governor to CUT OFF at approximately 120 to 140 PSI."),
+act("9B. Wait for governor cut-off","Sit and wait for the governor system to cycle."),
+script("9C. Announce governor cut-off","My Air Governor has CUT OFF at ___ on my Primary and ___ on my secondary."),
+act("10A. Retrieve chocks","Exit the cab using 3 points of contact, close the door, retrieve the chocks and put them on the floor of the back seat."),
+act("10B. Reenter and buckle up","Reenter using 3 points of contact. Put your seat belt back on.")]],
+["Final brake checks",[
+act("Tractor parking brake tug test","Pull YELLOW knob OUT, push RED knob IN. Tug twice in Drive."),
+script("Announce tractor brake result","Parking Brakes Held"),
+act("Trailer brake tug test","Pull RED knob OUT, push YELLOW knob IN. Tug twice in Drive."),
+script("Announce trailer brake result","Brakes held."),
+script("Explain service brake test","Now I will perform a service brake test. I will release both my tractor and trailer brakes, allow the truck to accelerate to approx. 5 MPH and apply the brakes. Brakes should function properly and the truck should not PULL left or right."),
+act("Perform service brake test","Push both knobs IN. Drive approximately 5 MPH and brake firmly in the designated test area."),
+script("Announce service brake test result","Brakes functioned properly, and the truck did not pull left or right.")]],
+["Exterior light check",[
+act("Secure vehicle","Set brakes. Put truck in neutral. Shut engine OFF."),
+script("Establish electrical power","I am shutting my engine off and turning my key to the on position so that I have electrical power. I am checking to make sure my lights are on."),
+script("Request examiner assistance","Would you please assist me with my exterior light check?"),
+act("Front lights","Direct examiner to check all front lights."),
+act("Side lights","Direct examiner to check all side lights."),
+act("Rear lights","Direct examiner to check all rear lights."),
+script("Conclusion","This concludes my Pretrip and In-cab Inspection.")]]
+];
+const questions=[
+["What must be done before the walk-around?",["Start engine and release brakes","Chock wheels and keep keys in pocket","Remove chocks"],1,"Wheels chocked, keys in pocket."],
+["What is the required minimum steer tire tread?",["2/32 inch","6/32 inch","4/32 inch"],2,"The guide specifies 4/32 inch for the steer axle."],
+["How do you verify tire pressure?",["Air pressure gauge","Kick the tire","Look at tread depth"],0,"State that you would use an air pressure gauge."],
+["Where must the fifth-wheel jaws lock?",["Kingpin head","Kingpin shank","Apron edge"],1,"Jaws must lock around the kingpin shank with no play."],
+["Safe start requires:",["Drive gear and brakes released","Neutral and brakes set","Engine running and both knobs in"],1,"Truck in neutral, brakes set."],
+["Governor cut-off target?",["60 PSI","40–20 PSI","Approximately 120–140 PSI"],2,"Announce actual primary and secondary readings."],
+["Applied leakage setup?",["Engine ON, parking brakes set","Engine OFF, key ON, both knobs IN; air settled","Engine OFF, key OFF, both knobs OUT"],1,"Ensure chocks remain in place; air settles after releasing brakes."],
+["When do you start the leakage timer?",["After you apply the brake pedal","Before pressing the pedal","As soon as the engine shuts off"],0,"Pedal FIRST, timer second."],
+["Allowable leakage?",["5 PSI in 30 seconds","3 PSI in 10 seconds","4 PSI in 60 seconds"],2,"No more than 4 PSI in 60 seconds per guide."],
+["When should you stop fanning for low-air warning?",["When alarm and light activate, approximately 60 PSI","At 120 PSI","After both knobs pop"],0,"Stop at warning activation and announce actual pressure."],
+["Spring brake test ends when:",["Low-air warning turns on","Both knobs pop out, approximately 40–20 PSI","Governor cuts off"],1,"Report actual trailer and tractor activation pressures."],
+["During air rebuild, what must you announce?",["About 5 MPH","Only the oil level","Warning cut-off and actual primary/secondary governor cut-off pressures"],2,"Report actual pressure readings, not memorized values."],
+["Tractor parking brake tug: knob positions?",["Yellow OUT, red IN","Yellow IN, red OUT","Both IN"],0,"Tug twice in Drive and report the actual result."],
+["Trailer brake tug: knob positions?",["Both OUT","Yellow IN, red OUT","Both IN"],1,"Pull red, push yellow, tug twice."],
+["Service brake test target?",["15 MPH with vehicle pulling left","Both knobs OUT at 5 MPH","Both knobs IN; about 5 MPH; brake firmly; no pull"],2,"Brakes should function and the truck should not pull left or right."],
+["What is the exterior light check request?",["Would you please assist me with my exterior light check?","My lights look good","May I skip the lights?"],0,"Ask the examiner and cover front, sides and rear."]
+];
+const $=id=>document.getElementById(id), key='va-cdl-pretrip-v2026-class';let state={done:{},answers:{},mode:'study',filter:'all',quizOpen:false};let persistence=true;
+try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved)state={...state,...saved}}catch(e){persistence=false;}
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){persistence=false;$('saveNote').textContent='Browser storage unavailable; progress lasts for this open page.'}}
+if(!persistence)$('saveNote').textContent='Browser storage unavailable; progress lasts for this open page.';
+const total=sections.reduce((a,s)=>a+s[1].length,0);const nodes=[];
+const make=(tag,cls,value)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(value!==undefined)e.textContent=value;return e};
+function update(){let count=0;sections.forEach((s,i)=>{let filled=0;s[1].forEach((x,j)=>{const k=i+'-'+j,done=!!state.done[k],n=nodes[i].items[j];filled+=Number(done);n.check.checked=done;n.root.classList.toggle('done',done);n.root.hidden=state.filter==='remaining'&&done;n.prompt.hidden=state.mode==='memory'||done});count+=filled;nodes[i].chip.textContent=filled+'/'+s[1].length;nodes[i].chip.classList.toggle('complete',filled===s[1].length);nodes[i].root.hidden=(state.filter==='air'&&i!==9)||(state.filter==='remaining'&&filled===s[1].length)});$('progressText').textContent=count+' / '+total+' completed';$('percent').textContent=Math.round(count/total*100)+'%';$('bar').max=total;$('bar').value=count;if(count===total){state.quizOpen=true;$('quizIntro').textContent='Checklist complete! Test your retention with this summary quiz.'}$('quizPanel').hidden=!state.quizOpen;$('quizLaunch').hidden=state.quizOpen;$('mode').value=state.mode;$('filter').value=state.filter;save()}
+let timerDeadline=0,timerInterval=null,remain=60,lastAnnounced=60,context=null;
+function beep(){try{if(!context)return;const osc=context.createOscillator(),gain=context.createGain();osc.connect(gain);gain.connect(context.destination);osc.frequency.value=740;gain.gain.value=.1;osc.start();osc.stop(context.currentTime+.3)}catch(e){}}
+function tick(){if(!timerDeadline)return;remain=Math.max(0,Math.ceil((timerDeadline-Date.now())/1000));$('timerRead').textContent='00:'+String(remain).padStart(2,'0');if(remain===60)$('timerRead').textContent='01:00';const reminders=[45,30,15,0];const crossed=reminders.find(n=>lastAnnounced>n&&remain<=n);if(crossed!==undefined){$('timerMsg').textContent=remain===0?'60 seconds elapsed. Read gauges and report actual loss.':remain+' seconds remaining — maintain steady pedal pressure.';beep();if(navigator.vibrate)navigator.vibrate(remain===0?[150,80,150]:80)}lastAnnounced=remain;if(remain===0){clearInterval(timerInterval);timerInterval=null;timerDeadline=0;$('timerStart').disabled=false;$('timerStart').textContent='Start new 60-sec test';$('timerCancel').disabled=true}}
+function resetTimer(){clearInterval(timerInterval);timerInterval=null;timerDeadline=0;remain=60;lastAnnounced=60;$('timerRead').textContent='01:00';$('timerMsg').textContent='Pedal first. Timer second.';$('timerStart').disabled=false;$('timerStart').textContent='Start 60-second test';$('timerCancel').disabled=true}
+function makeTimer(){const box=make('div','timer');box.append(make('b',null,'Applied leakage timer'),make('p','muted','Start only AFTER applying the brake pedal. Keep the test screen visible; sound/vibration depends on device and settings.'));const display=make('div','time','01:00');display.id='timerRead';display.setAttribute('role','timer');box.append(display);const message=make('div','timer-message','Pedal first. Timer second.');message.id='timerMsg';message.setAttribute('role','status');box.append(message);const controls=make('div','controls');const start=make('button','primary','Start 60-second test');start.id='timerStart';start.type='button';start.onclick=()=>{try{context=context||new(window.AudioContext||window.webkitAudioContext)();context.resume().catch(()=>{})}catch(e){}timerDeadline=Date.now()+60000;remain=60;lastAnnounced=60;start.disabled=true;$('timerCancel').disabled=false;$('timerMsg').textContent='Test running — hold steady pressure.';tick();timerInterval=setInterval(tick,100)};const stop=make('button',null,'Cancel / reset');stop.id='timerCancel';stop.type='button';stop.disabled=true;stop.onclick=resetTimer;controls.append(start,stop);box.append(controls);return box}
+sections.forEach((section,i)=>{const details=make('details',i===9?'critical':'');details.open=i===0||i===9;const summary=make('summary');const title=make('span',null,(i+1)+'. '+section[0]),chip=make('span','chip');summary.append(title,chip);details.append(summary);if(i===9)details.append(make('p','critical-text','Critical: perform each action in sequence. Fill in blanks with actual readings.'));const items=[];section[1].forEach((item,j)=>{const k=i+'-'+j;const root=make('div','step');const label=make('label','step-label');const check=make('input');check.type='checkbox';check.setAttribute('aria-label',item.name);check.onchange=()=>{state.done[k]=check.checked;update()};label.append(check,make('span',null,item.name));root.append(label);const prompt=make('div','prompt '+(item.type==='action'?'action':''));prompt.append(make('b',null,item.type==='script'?'Required script':item.type==='action'?'Do':'Say'),make('em',null,item.type==='action'?item.prompt:'“'+item.prompt+'”'));if(item.action){prompt.append(make('p',null,'DO: '+item.action))}root.append(prompt);if(item.timer)root.append(makeTimer());details.append(root);items.push({root,check,prompt})});$('checklist').append(details);nodes.push({root:details,chip,items})});
+$('mode').onchange=e=>{state.mode=e.target.value;update()};$('filter').onchange=e=>{state.filter=e.target.value;if(state.filter==='air')nodes[9].root.open=true;else if(state.filter==='remaining')nodes.forEach(n=>n.root.open=true);update()};$('reset').onclick=()=>{if(confirm('Reset all checklist progress, timer and quiz answers?')){state={done:{},answers:{},mode:'study',filter:'all',quizOpen:false};resetTimer();renderQuiz();$('score').textContent='';update();window.scrollTo({top:0,behavior:'smooth'})}};
+function renderQuiz(){const form=$('quiz');form.replaceChildren();questions.forEach((q,i)=>{const field=make('fieldset','quizitem');field.append(make('legend',null,(i+1)+'. '+q[0]));q[1].forEach((answer,j)=>{const label=make('label'),radio=make('input');radio.type='radio';radio.name='q'+i;radio.value=j;radio.checked=state.answers[i]===j;radio.onchange=()=>{state.answers[i]=j;save();$('score').textContent='';form.querySelectorAll('.feedback').forEach(e=>e.remove())};label.append(radio,make('span',null,answer));field.append(label)});form.append(field)})}
+$('openQuiz').onclick=()=>{state.quizOpen=true;update();$('quizPanel').scrollIntoView({behavior:'smooth'})};$('grade').onclick=()=>{if(Object.keys(state.answers).length<questions.length){$('score').textContent='Please answer every question before grading.';return}let result=0;[...$('quiz').children].forEach((field,i)=>{field.querySelector('.feedback')?.remove();const q=questions[i],ok=state.answers[i]===q[2];result+=Number(ok);field.append(make('div','feedback',(ok?'✓ Correct. ':'✗ Correct answer: '+q[1][q[2]]+'. ')+q[3]))});$('score').textContent='Score: '+result+' / '+questions.length+' ('+Math.round(result/questions.length*100)+'%). '+(result===questions.length?'Excellent work!':'Review missed questions and practice again.')};$('retake').onclick=()=>{state.answers={};renderQuiz();$('score').textContent='';save()};renderQuiz();update();
+</script></body></html>
